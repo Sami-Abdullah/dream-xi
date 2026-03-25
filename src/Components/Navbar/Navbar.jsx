@@ -1,13 +1,17 @@
 import React from 'react';
-
+import logo from '../../assets/logo.png'
 const Navbar = () => {
   return (
-    <div class="navbar bg-base-100 shadow-sm">
-      <div class="flex-1">
-        <a class="btn btn-ghost text-xl">daisyUI</a>
+    <div className="navbar bg-base-100 container mx-auto pt-12">
+      <div className="flex-1">
+        <a href=''><img src={logo} alt="" /></a>
       </div>
-      <div class="flex-none">
-        <button class="btn flex">
+      <div className="flex items-center gap-12">
+        <span>Home</span>
+        <span>Fixture</span>
+        <span>Teams</span>
+        <span>Schedules</span>
+        <button className="btn flex">
           0 Coin
         </button>
       </div>

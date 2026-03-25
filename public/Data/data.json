@@ -1,13 +1,13 @@
 [
   {
-    "playerName": "Virat Kohli",
-    "playerCountry": "India",
-    "playerImg": "https://example.com/images/virat-kohli.jpg",
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerImg": "https://i.ibb.co.com/Nd755Mr8/kane-williamson.jpg",
     "playerType": "Batsman",
-    "rating": 95,
+    "rating": 91,
     "battingStyle": "Right-hand bat",
-    "bowlingStyle": "Right-arm medium",
-    "price": 1500000
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1300000
   },
   {
     "playerName": "Babar Azam",
@@ -28,16 +28,6 @@
     "battingStyle": "Left-hand bat",
     "bowlingStyle": "Right-arm fast-medium",
     "price": 1600000
-  },
-  {
-    "playerName": "Kane Williamson",
-    "playerCountry": "New Zealand",
-    "playerImg": "https://example.com/images/kane-williamson.jpg",
-    "playerType": "Batsman",
-    "rating": 91,
-    "battingStyle": "Right-hand bat",
-    "bowlingStyle": "Right-arm offbreak",
-    "price": 1300000
   },
   {
     "playerName": "Shakib Al Hasan",
