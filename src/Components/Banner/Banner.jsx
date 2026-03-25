@@ -4,7 +4,7 @@ import main from '../../assets/banner-main.png'
 const Banner = () => {
   return (
     <div
-      className="bg-cover bg-center py-16 px-64 container mx-auto text-center space-y-3 rounded-xl"
+      className="bg-cover bg-center py-16 px-64 container mx-auto text-center space-y-3 rounded-xl mb-12"
       style={{ backgroundImage: `url(${background})` }}
     >
       <img src={main} alt="" className='mx-auto'/>
