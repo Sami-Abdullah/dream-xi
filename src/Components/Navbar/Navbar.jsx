@@ -1,6 +1,6 @@
 import React from 'react';
 import logo from '../../assets/logo.png'
-const Navbar = () => {
+const Navbar = ({coins}) => {
   return (
     <div className="navbar bg-base-100 container mx-auto pt-12">
       <div className="flex-1">
@@ -12,7 +12,7 @@ const Navbar = () => {
         <span>Teams</span>
         <span>Schedules</span>
         <button className="btn flex">
-          0 Coin
+          {coins} Coin
         </button>
       </div>
     </div>

@@ -1,11 +1,12 @@
 import React, { use,useState } from 'react';
 import Player from '../Player/Avaiableplayer';
 import Avaiableplayer from '../Player/Avaiableplayer';
+import Selectedplayer from '../Player/Selectedplayer';
 
 
 
 
-const Players = ({ playerPromise }) => {
+const Players = ({ playerPromise,coins,setCoins }) => {
   const players = use(playerPromise);
   const [selectedType,setselectedType]=useState("available")
 
@@ -21,8 +22,9 @@ const Players = ({ playerPromise }) => {
         </div>
       </div>
 
-
-      {selectedType==='available'? <Avaiableplayer players={players}></Avaiableplayer>:<div>selected</div>}
+      <div className='grid gird-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3'>
+      {selectedType==='available'? <Avaiableplayer players={players} coins={coins} setCoins={setCoins}></Avaiableplayer>:<Selectedplayer></Selectedplayer>}
+      </div>
 
 
     </div>

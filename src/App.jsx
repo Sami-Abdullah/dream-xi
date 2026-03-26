@@ -1,5 +1,5 @@
 
-import { Suspense } from 'react'
+import { Suspense, useState } from 'react'
 import './App.css'
 import Banner from './Components/Banner/Banner'
 import Navbar from './Components/Navbar/Navbar'
@@ -11,16 +11,17 @@ const fetchPlayer = async () => {
   return res.json();
 }
 
-function App() {
 
+function App() {
+  const [coins,setCoins] = useState(20)
   const playerPromise = fetchPlayer()
   return (
     <>
     
-      <Navbar></Navbar>
+      <Navbar coins={coins}></Navbar>
       <Banner></Banner>
       <Suspense fallback={<span className="loading loading-spinner loading-xl"></span>}>
-        <Players playerPromise={playerPromise}></Players>
+        <Players coins={coins} setCoins={setCoins} playerPromise={playerPromise}></Players>
 
       </Suspense>
     </>
