@@ -1,7 +1,7 @@
 import { CircleUserRound, Flag } from 'lucide-react';
 import React, { useState } from 'react';
 
-const Card = ({ player, coins, setCoins }) => {
+const Card = ({ player, coins, setCoins, selectedPlayer, setSelectedPlayer }) => {
   const [isSelected, setIsSelected] = useState(false)
 
   const selected = () => {
@@ -10,6 +10,7 @@ const Card = ({ player, coins, setCoins }) => {
       setIsSelected(true)
       setCoins(coins - player.price)
       alert(`you bougth ${player.playerName}`)
+      setSelectedPlayer([...selectedPlayer,player])
     } else {
       alert("you are poor")
       setIsSelected(false)

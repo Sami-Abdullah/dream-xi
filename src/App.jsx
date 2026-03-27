@@ -13,7 +13,7 @@ const fetchPlayer = async () => {
 
 
 function App() {
-  const [coins,setCoins] = useState(20)
+  const [coins,setCoins] = useState(100)
   const playerPromise = fetchPlayer()
   return (
     <>

@@ -1,10 +1,21 @@
 import React from 'react';
+import Linecard from '../../UI/Linecard';
 
-const Selectedplayer = () => {
+const Selectedplayer = ({selectedPlayer,setSelectedPlayer}) => {
+  console.log(selectedPlayer);
+  console.log(Array.isArray(selectedPlayer));
   return (
-    <div>
-      select 
-    </div>
+    <>
+      {
+        selectedPlayer.map((player,index)=>(
+        <Linecard 
+          key={index} 
+          player={player} 
+          selectedPlayer={selectedPlayer}
+          setSelectedPlayer={setSelectedPlayer}
+        ></Linecard>))
+      }
+    </>
   );
 };
 
